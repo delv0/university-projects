@@ -1,6 +1,6 @@
 public class E1dot4
 {
-    private static void main(String[] args)
+    public static void main(String[] args)
     {
         double balance = 1000;
         double rate = 0.05;
