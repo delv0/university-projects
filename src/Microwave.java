@@ -1,4 +1,4 @@
-//P3.5 p. 162
+//P3.5
 public class Microwave {
 
     private int time;
@@ -25,7 +25,7 @@ public class Microwave {
         this.time = 0;
         this.powerLevel = 1;
     }
-    
+
     public void start() {
         System.out.println("Cooking for " + time + " seconds at level " + powerLevel);
     }

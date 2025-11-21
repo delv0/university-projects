@@ -1,4 +1,4 @@
-//P3.3 p. 162
+//P3.3
 public class Balloon {
 
     private double radius;
